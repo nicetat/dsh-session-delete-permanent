@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Session tools",
+    "zh": "会话工具"
+  },
+  "description": {
+    "en": "Plugins that add actions to DeepSeek Harness session menus.",
+    "zh": "为 DeepSeek Harness 会话菜单增加操作的插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-delete-permanent",
+      "title": {
+        "en": "Permanent session delete",
+        "zh": "永久删除会话"
+      },
+      "description": {
+        "en": "Adds a Delete action to the session right-click menu; after confirmation it permanently removes the session's local history and files.",
+        "zh": "在会话右键菜单增加「删除」项，确认后永久删除该会话的本地记录和文件。"
+      },
+      "author": "nicetat",
+      "homepage": "https://github.com/nicetat/dsh-session-delete-permanent",
+      "repository": {
+        "url": "https://github.com/nicetat/dsh-session-delete-permanent"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797862041,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
