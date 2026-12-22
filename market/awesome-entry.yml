@@ -1,0 +1,6 @@
+url: https://github.com/nicetat/dsh-session-delete-permanent
+name: nicetat/dsh-session-delete-permanent
+category: session
+description:
+  en: Add a permanent Delete action to the session right-click menu, removing a session's local history and files after confirmation.
+  zh: 在会话右键菜单增加「删除」项，确认后永久删除该会话的本地记录和文件。
